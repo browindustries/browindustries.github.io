@@ -77,6 +77,8 @@
   $$('.rise').forEach((el, n) => { el.style.setProperty('--n', n); io.observe(el); });
 
   /* Scroll: headline squeeze, stack depth, ticker, wordmark */
+  const steps = $('.steps'), stepEls = $$('.steps li');
+  if (reduce) stepEls.forEach(li => li.classList.add('on'));
   const track = $('.ticker-track'), word = $('.wordmark span'), wordBox = $('.wordmark');
   let ticking = false, lastY = scrollY, tickX = 0;
   function onScroll() {
@@ -98,6 +100,7 @@
       });
       tickX += (y - lastY) * .45; lastY = y;
       track.style.marginLeft = (-(((tickX % 600) + 600) % 600)) + 'px';
+      if (steps) { const sr = steps.getBoundingClientRect(); if (sr.top < vh && sr.bottom > 0) { const p = clamp((vh * .78 - sr.top) / (innerWidth >= 860 ? vh * .5 : sr.height), 0, 1); steps.style.setProperty('--p', p); stepEls.forEach((li, i) => li.classList.toggle('on', p >= i / (stepEls.length - 1) - .02)); } }
       const r = wordBox.getBoundingClientRect();
       if (r.top < vh && r.bottom > 0) word.style.fontStretch = (62 + 63 * clamp((vh - r.top) / (r.height + vh * .25), 0, 1)) + '%';
     }
