@@ -112,29 +112,41 @@
   let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { sizeField(); if (megaLines.length) { const live = megaLive; buildMega(); } fitWordmark(); onScroll(); if (reduce) drawField(0); }, 120); });
   addEventListener('pointermove', e => { if (e.pointerType === 'mouse' && !reduce) { const r = wordBox.getBoundingClientRect(); if (r.top < innerHeight) word.style.fontStretch = (62 + 63 * e.clientX / innerWidth) + '%'; } }, { passive: true });
 
-  /* Don't Let Go */
-  const hold = $('.hold'), timeEl = $('.hold-time'), bestEl = $('.hold-best');
-  let t0 = 0, held = false, best = 0, raf = 0;
+  /* Don't Let Go: the button drifts and shrinks; slide off or lift and the run ends */
+  const hold = $('.hold'), zone = $('.hold-zone'), timeEl = $('.hold-time'), bestEl = $('.hold-best');
+  let t0 = 0, held = false, best = 0, raf = 0, fx = null, fy = 0, ax = 0, ay = 0;
   function frame() {
     if (!held) return;
     const s = (performance.now() - t0) / 1000;
     timeEl.textContent = s.toFixed(2);
     if (!reduce) {
-      const a = Math.min(7, s * .55);
-      hold.style.setProperty('--s', Math.max(.5, 1 - s * .022));
-      hold.style.setProperty('--jx', (Math.random() - .5) * a + 'px');
-      hold.style.setProperty('--jy', (Math.random() - .5) * a + 'px');
+      const k = clamp((s - 2.5) / 14, 0, 1), sp = 1 + k * 1.4;
+      const x = ax * k * Math.sin(s * 1.15 * sp) + (Math.random() - .5) * k * 5;
+      const y = ay * k * Math.sin(s * 1.9 * sp + .8) + (Math.random() - .5) * k * 5;
+      hold.style.setProperty('--s', Math.max(.55, 1 - s * .02));
+      hold.style.setProperty('--jx', x + 'px'); hold.style.setProperty('--jy', y + 'px');
+    }
+    if (fx !== null) {
+      const r = hold.getBoundingClientRect();
+      if (Math.hypot(fx - (r.left + r.width / 2), fy - (r.top + r.height / 2)) > r.width / 2 + 14) return letGo();
     }
     raf = requestAnimationFrame(frame);
   }
-  function press(e) { if (held) return; held = true; t0 = performance.now(); hold.classList.add('down'); if (e && e.pointerId != null) try { hold.setPointerCapture(e.pointerId); } catch (_) {} frame(); }
+  function press(e) {
+    if (held) return; held = true; t0 = performance.now(); hold.classList.add('down');
+    const z = zone.getBoundingClientRect(), r = hold.getBoundingClientRect();
+    ax = Math.max(0, (z.width - r.width) / 2); ay = Math.max(0, (z.height - r.height) / 2);
+    if (e && e.pointerId != null) { fx = e.clientX; fy = e.clientY; try { hold.setPointerCapture(e.pointerId); } catch (_) {} } else fx = null;
+    frame();
+  }
   function letGo() {
     if (!held) return; held = false; cancelAnimationFrame(raf);
     const s = (performance.now() - t0) / 1000; best = Math.max(best, s);
-    bestEl.textContent = 'Best ' + best.toFixed(2);
+    timeEl.textContent = s.toFixed(2); bestEl.textContent = 'Best ' + best.toFixed(2);
     hold.classList.remove('down'); ['--s', '--jx', '--jy'].forEach(p => hold.style.removeProperty(p));
   }
   hold.addEventListener('pointerdown', e => { e.preventDefault(); press(e); });
+  hold.addEventListener('pointermove', e => { if (held) { fx = e.clientX; fy = e.clientY; } });
   ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(n => hold.addEventListener(n, letGo));
   hold.addEventListener('contextmenu', e => e.preventDefault());
   hold.addEventListener('keydown', e => { if ((e.key === ' ' || e.key === 'Enter') && !e.repeat) { e.preventDefault(); press(); } });
@@ -155,6 +167,18 @@
     (function step() { shown += (target - shown) * .22; if (Math.abs(target - shown) < 1) shown = target; outPay.textContent = usd(shown); if (shown !== target) calcRaf = requestAnimationFrame(step); })();
   }
   inP.addEventListener('input', calc); inR.addEventListener('input', calc); calc();
+
+  /* TurfTrace: area counts up as the outline closes */
+  const tline = $('.turf-line'), sq = $('.turf-sqft'), ac = $('.turf-acres'), AREA = 18295;
+  let turfRaf = 0;
+  function countArea() {
+    cancelAnimationFrame(turfRaf); const s0 = performance.now();
+    (function step(t) { const p = clamp((t - s0) / 3300, 0, 1), e = p * p * (3 - 2 * p), v = AREA * e;
+      sq.textContent = Math.round(v).toLocaleString('en-US') + ' sq ft'; ac.textContent = (v / 43560).toFixed(2) + ' acres';
+      if (p < 1) turfRaf = requestAnimationFrame(step); })(s0);
+  }
+  if (reduce) { sq.textContent = AREA.toLocaleString('en-US') + ' sq ft'; ac.textContent = '0.42 acres'; }
+  else { tline.addEventListener('animationstart', countArea); tline.addEventListener('animationiteration', countArea); }
 
   onScroll();
 })();
