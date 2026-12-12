@@ -1,9 +1,9 @@
 @font-face{font-family:"Archivo";src:url("/assets/fonts/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{
-  --paper:#ffffff;--band:#f3f5f8;--ink:#0e1a2b;--body:#27323f;--muted:#5b6776;--line:#d9dfe6;--link:#1746d1;--mark-fg:#ffffff;
+  --paper:#ffffff;--band:#F4F6F9;--ink:#10141C;--body:#2b3340;--muted:#5d687a;--line:#dde2ea;--link:#2E49B7;--cobalt:#587CFF;
   --sans:"Archivo",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
 }
-@media(prefers-color-scheme:dark){:root{--paper:#0c1420;--band:#121c2b;--ink:#f2f5f9;--body:#cfd6df;--muted:#93a0b0;--line:#243143;--link:#8fb0ff;--mark-fg:#0c1420}}
+@media(prefers-color-scheme:dark){:root{--paper:#10141C;--band:#171c26;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A0ACC0;--line:#252C38;--link:#91A8FF}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--body);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
@@ -15,8 +15,11 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3
 /* Header */
 .site-header{border-bottom:1px solid var(--line)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.brand{white-space:nowrap;display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none;font-weight:700;font-stretch:112%;font-size:17px;letter-spacing:-.005em}
-.brand-mark{display:grid;place-items:center;width:30px;height:30px;border-radius:7px;background:var(--ink);color:var(--mark-fg);font-weight:800;font-size:18px;line-height:1}
+.brand{white-space:nowrap;display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
+.brand-mark{width:31px;height:31px;flex:none;fill:var(--cobalt);stroke:var(--cobalt);stroke-width:3;stroke-linejoin:round}
+.brand-word{display:grid;justify-items:start;line-height:1}
+.brand-word b{font-weight:900;font-stretch:120%;font-size:19px;letter-spacing:.005em}
+.brand-word i{margin-top:3px;font-style:normal;font-weight:700;font-size:7.4px;letter-spacing:.235em;text-transform:uppercase}
 .site-nav{display:flex;gap:26px}
 .site-nav a{color:var(--muted);text-decoration:none;font-size:15.5px;font-weight:500}
 .site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--ink)}
@@ -78,11 +81,9 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3
 }
 @media(max-width:460px){
   .site-header .wrap{min-height:60px}
-  .brand{font-size:16px;gap:9px}
-  .brand-mark{width:27px;height:27px;font-size:16px}
   .site-nav{gap:16px}
   .site-nav a{font-size:15px}
-  .site-nav a[href="/#apps"]{display:none}
+  .site-nav a[href="/#apps"],.site-nav a[href="/#companies"]{display:none}
 }
 
 /* Page-to-page transitions */

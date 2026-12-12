@@ -10,8 +10,8 @@
   let megaLines = [];
   function buildMega() {
     const lines = innerWidth < 760
-      ? ['Apps', 'and games,', 'built in', 'Fort Wayne,', 'Indiana.']
-      : ['Apps and games,', 'built in Fort Wayne,', 'Indiana.'];
+      ? ['Ideas', 'into', 'industry.']
+      : ['Ideas into', 'industry.'];
     mega.innerHTML = lines.map((l, n) => `<span class="line" aria-hidden="true"><span class="line-in" style="--n:${n}">${l}</span></span>`).join('');
     megaLines = $$('.line-in', mega);
     fitMega();
@@ -21,7 +21,7 @@
     mega.style.fontSize = '100px';
     megaLines.forEach(l => { l.style.transition = 'none'; l.style.fontStretch = '122%'; });
     const widest = Math.max(...megaLines.map(l => l.getBoundingClientRect().width));
-    const cap = Math.min(150, innerHeight * (megaLines.length > 3 ? .1 : .19));
+    const cap = Math.min(230, innerHeight * (megaLines.length > 2 ? .15 : .24));
     mega.style.fontSize = Math.min(cap, avail * 100 / widest * .985) + 'px';
     megaLines.forEach(l => { l.style.transition = ''; l.style.fontStretch = ''; });
   }
@@ -58,7 +58,7 @@
       const dx = x - px, dy = y - py, f = Math.exp(-(dx * dx + dy * dy) / R2);
       const r = .7 + 1.7 * w + 5.5 * f;
       ctx.globalAlpha = clamp(.1 + .34 * w + .75 * f, 0, 1);
-      ctx.fillStyle = f > .08 ? `rgb(${255},${Math.round(120 + 90 * (1 - f))},${Math.round(90 + 130 * (1 - f))})` : '#8fa6cc';
+      ctx.fillStyle = f > .08 ? `rgb(${Math.round(160 - 72 * f)},${Math.round(172 - 48 * f)},${Math.round(192 + 63 * f)})` : '#A0ACC0';
       ctx.beginPath(); ctx.arc(x - dx * f * .09, y - dy * f * .09, r, 0, 6.2832); ctx.fill();
     }
     ctx.globalAlpha = 1;
