@@ -29,7 +29,7 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 .ticker span{font-weight:800;font-stretch:125%;font-size:clamp(30px,6vw,60px);line-height:1;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.3px #6b7689;white-space:nowrap}
 .ticker span:nth-of-type(6n+1){-webkit-text-stroke-color:#ff4a45}
 .ticker span:nth-of-type(6n+5){-webkit-text-stroke-color:#c9f25e}
-.ticker span:nth-of-type(6n+2){-webkit-text-stroke-color:#ffb3c7}
+.ticker span:nth-of-type(6n+2){-webkit-text-stroke-color:#f0c877}
 .ticker span:nth-of-type(6n){-webkit-text-stroke-color:#ff7a2e}
 .ticker i{flex:none;width:12px;height:12px;background:#587CFF;transform:rotate(45deg)}
 @keyframes tick{to{transform:translateX(-50%)}}
@@ -54,7 +54,7 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 .viz{position:relative;min-height:0;display:grid;place-items:center}
 
 .card-dlg{--bg:#16090b;--fg:#fff3f1}
-.card-stapley{--bg:#ffb3c7;--fg:#2a0a14}
+.card-stapley{--bg:#f6eddc;--fg:#2b1b0e}
 .card-calc{--bg:#dff3e3;--fg:#0b3320}
 .card-verdis{--bg:#0f3f26;--fg:#eafbe9}
 .card-turf{--bg:#c9f25e;--fg:#14210a}
@@ -74,14 +74,12 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 @keyframes ring{from{transform:scale(.92);opacity:1}to{transform:scale(1.32);opacity:0}}
 
 /* Stapley */
-.viz-stapley{display:block;min-height:180px}
-.pole{position:absolute;left:50%;top:0;bottom:0;width:46px;margin-left:-23px;border-radius:6px;background:linear-gradient(90deg,#5c3a1d,#8f6035 42%,#5c3a1d)}
-.flyer{position:absolute;left:var(--x);top:calc(var(--y) + 3%);width:43%;height:45%;padding:12% 9% 0;border-radius:5px;background:var(--c);box-shadow:0 10px 22px rgba(42,10,20,.28);transform:rotate(var(--r));opacity:0;animation:staple 9s var(--ease) infinite paused;animation-delay:calc(var(--d)*.9s + .3s)}
-.flyer::before{content:"";position:absolute;left:50%;top:7px;width:20px;height:4px;margin-left:-10px;border-radius:2px;background:#8c95a3;box-shadow:0 1px 0 rgba(0,0,0,.25)}
-.flyer b{display:block;height:16%;border-radius:3px;background:#2a0a14}
-.flyer::after{content:"";display:block;height:44%;margin-top:12%;background:repeating-linear-gradient(#2a0a14 0 3px,transparent 3px 11px);opacity:.42}
-.card.in .flyer{animation-play-state:running}
-@keyframes staple{0%{opacity:0;transform:translateY(-34px) rotate(calc(var(--r) - 14deg)) scale(1.28)}5%{opacity:1;transform:rotate(var(--r)) scale(.97)}8%,88%{opacity:1;transform:rotate(var(--r))}96%,100%{opacity:0;transform:translateY(16px) rotate(var(--r))}}
+.viz-stapley{min-height:180px;place-items:end center;overflow:visible}
+.viz-stapley img{display:block;height:100%;width:auto;max-width:100%;min-height:0;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 18px 26px rgba(60,35,10,.22));transform-origin:50% 100%}
+.js .card-stapley .viz{transform:translateY(46%) rotate(-3deg)}
+.js .card-stapley.in .viz{transform:none;transition:opacity .7s var(--ease) .15s,transform 1.3s var(--ease) .15s}
+.card-stapley.in .viz-stapley img{animation:sway 7s ease-in-out 1.6s infinite}
+@keyframes sway{0%,100%{transform:rotate(0)}50%{transform:rotate(1.1deg)}}
 
 /* RealtyCalc */
 .viz-calc{place-items:stretch;align-content:center;gap:14px;max-width:560px;width:100%;justify-self:start}
@@ -208,7 +206,8 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 @media(max-height:600px){.card{position:relative;top:auto;height:auto}.viz{min-height:200px}}
 @media(prefers-reduced-motion:reduce){
   .ticker-track,.cue svg,.hold::before,.jobs li,.river{animation:none}
-  .flyer{animation:none;opacity:1}
+  .viz-stapley img{animation:none!important}
+  .js .card-stapley .viz{transform:none}
   .jobs i{animation:none;background:#0d3320}
   .gorge{animation:none;height:72%}
   .js .mega.split .line-in,.js .card-name,.js .card-kind,.js .card-desc,.js .card-links,.js .viz,.js .rise,.js .lede,.js .cue,.js .arm .arm-name{opacity:1;transform:none;font-stretch:122%;transition:none}
