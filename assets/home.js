@@ -72,7 +72,7 @@
   new IntersectionObserver(e => fieldOn = e[0].isIntersecting).observe(hero);
 
   /* Reveal on enter */
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); if (e.target.classList.contains('card-down')) cut(); if (!e.target.classList.contains('card')) io.unobserve(e.target); } }), { threshold: .3 });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); if (!e.target.classList.contains('card')) io.unobserve(e.target); } }), { threshold: .3 });
   const cards = $$('.card'); cards.forEach(c => io.observe(c));
   $$('.rise').forEach((el, n) => { el.style.setProperty('--n', n); io.observe(el); });
 
@@ -155,11 +155,6 @@
     (function step() { shown += (target - shown) * .22; if (Math.abs(target - shown) < 1) shown = target; outPay.textContent = usd(shown); if (shown !== target) calcRaf = requestAnimationFrame(step); })();
   }
   inP.addEventListener('input', calc); inR.addEventListener('input', calc); calc();
-
-  /* Downcut */
-  const cutBtn = $('.cut'); let cutTimer;
-  function cut() { if (reduce) return; cutBtn.classList.remove('go'); void cutBtn.offsetWidth; cutBtn.classList.add('go'); clearTimeout(cutTimer); cutTimer = setTimeout(() => cutBtn.classList.remove('go'), 2200); }
-  cutBtn.addEventListener('click', cut);
 
   onScroll();
 })();
