@@ -170,8 +170,26 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 .steps li.on{opacity:1}
 .step-n{position:absolute;left:-46px;top:0;z-index:1;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#10141C;border:2px solid var(--line);color:var(--muted);font-weight:800;font-size:14px;transition:background .4s,border-color .4s,color .4s,transform .5s var(--ease)}
 .steps li.on .step-n{background:#587CFF;border-color:#587CFF;color:#10141C;transform:scale(1.12)}
-.steps h4{margin:0;color:var(--ink);font-weight:800;font-stretch:116%;font-size:26px;line-height:1.2;letter-spacing:-.015em}
+.steps h3,.steps h4{margin:0;color:var(--ink);font-weight:800;font-stretch:116%;font-size:26px;line-height:1.2;letter-spacing:-.015em}
 .steps p{margin:6px 0 0;max-width:26em;color:var(--body);font-size:17px;line-height:1.45}
+
+/* About page */
+.about-page main{padding-top:68px}
+.about-hero{padding:64px 0 26px}
+.about-eyebrow{margin:0 0 14px;color:#91A8FF;font-weight:700;font-stretch:110%;font-size:16px}
+.about-title{margin:0;color:var(--ink);font-weight:800;font-stretch:122%;font-size:clamp(44px,11.5vw,132px);line-height:.95;letter-spacing:-.03em}
+.about-title span{display:inline-block}
+.about-title span:last-child{color:#587CFF}
+.about-page .about-lead{margin:34px 0 0;max-width:30em;color:var(--body);font-weight:400;font-stretch:100%;font-size:clamp(18.5px,2vw,23px);line-height:1.5;letter-spacing:0}
+.pillars{padding:40px 0 16px}
+.pillars-grid{display:grid;gap:16px}
+.pillar{padding:26px 24px 28px;border-radius:24px;background:#171c26;border:1px solid var(--line)}
+.pillar h2{margin:0 0 10px;color:#91A8FF;font-size:15.5px;font-weight:700;font-stretch:110%}
+.pillar p{margin:0;color:var(--ink);font-weight:600;font-size:clamp(20px,2.4vw,27px);line-height:1.28;letter-spacing:-.01em}
+.cue-static{margin-top:40px;opacity:1!important;transform:none!important}
+.cue-static svg{animation:none}
+.about-page .creed{padding-bottom:84px}
+@media(min-width:860px){.pillars-grid{grid-template-columns:1fr 1fr;gap:22px}.pillar{padding:38px 38px 42px}}
 
 /* Companies */
 .arms{padding:56px 0 84px;scroll-margin-top:50px}
@@ -208,7 +226,7 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
   .steps::before,.steps::after{left:0;right:0;top:15px;bottom:auto;width:auto;height:2px}
   .steps::after{transform-origin:0 50%;transform:scaleX(var(--p))}
   .step-n{left:0;top:-52px}
-  .steps h4{font-size:24px}
+  .steps h3,.steps h4{font-size:24px}
   .steps p{font-size:16px}
   .arms-grid{grid-template-columns:1fr 1fr;gap:22px}
   .arm{min-height:400px;padding:44px}
