@@ -10,64 +10,95 @@
 <meta property="og:description" content="Brow Industries LLC is an independent software company in Fort Wayne, Indiana. Privacy policies, terms and support for Don&#x27;t Let Go, RealtyCalc, Verdis, TurfTrace and Downcut.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://browindustries.github.io/">
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c1420" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0a1322">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/home.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
+<body class="home">
 <header class="site-header"><div class="wrap">
 <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">B</span>Brow Industries</a>
 <nav class="site-nav" aria-label="Main"><a href="/#apps">Apps</a><a href="/support/">Support</a><a href="/#company">Contact</a></nav>
 </div></header>
 <main>
-<section class="hero"><div class="wrap">
-<h1>Apps and games, built in Fort Wayne, Indiana.</h1>
-<p>Brow Industries LLC is an independent software company. This site is the home for the privacy policies, terms and support for everything we publish.</p>
-</div></section>
-<section class="section" id="apps"><div class="wrap">
-<h2 class="section-title">Our apps</h2>
-<ul class="products">
-<li class="product">
-<div><h3>Don't Let Go</h3><span class="kind">iPhone game</span></div>
-<p>Hold the red button as long as you can.</p>
-<div class="product-links"><a href="/dontletgo/privacy/" aria-label="Don&#x27;t Let Go privacy">Privacy</a><a href="/dontletgo/terms/" aria-label="Don&#x27;t Let Go terms">Terms</a><a href="/support/" aria-label="Don&#x27;t Let Go support">Support</a></div>
-</li>
-<li class="product">
-<div><h3>RealtyCalc</h3><span class="kind">iPhone app</span></div>
-<p>Real estate investment calculators.</p>
-<div class="product-links"><a href="/realtycalc/privacy/" aria-label="RealtyCalc privacy">Privacy</a><a href="/realtycalc/terms/" aria-label="RealtyCalc terms">Terms</a><a href="/support/" aria-label="RealtyCalc support">Support</a></div>
-</li>
-<li class="product">
-<div><h3>Verdis</h3><span class="kind">Business software</span></div>
-<p>Software for running a landscaping business.</p>
-<div class="product-links"><a href="https://getverdis.com/privacy-policy/" aria-label="Verdis privacy">Privacy</a><a href="https://getverdis.com/terms/" aria-label="Verdis terms">Terms</a><a href="https://getverdis.com/" aria-label="Verdis website">Website</a></div>
-</li>
-<li class="product">
-<div><h3>TurfTrace</h3><span class="kind">Verdis app</span></div>
-<p>A companion app from Verdis for landscaping companies.</p>
-<div class="product-links"><a href="https://getverdis.com/privacy-policy/" aria-label="TurfTrace privacy">Privacy</a><a href="https://getverdis.com/terms/" aria-label="TurfTrace terms">Terms</a><a href="https://getverdis.com/contact/" aria-label="TurfTrace support">Support</a></div>
-</li>
-<li class="product">
-<div><h3>Downcut</h3><span class="kind">Game</span></div>
-<p>A game from Brow Industries.</p>
-<div class="product-links"><a href="https://playdowncut.com/privacy/" aria-label="Downcut privacy">Privacy</a><a href="https://playdowncut.com/support/" aria-label="Downcut support">Support</a><a href="https://playdowncut.com/" aria-label="Downcut website">Website</a></div>
-</li>
-</ul>
-</div></section>
+<section class="hero">
+<canvas class="field" aria-hidden="true"></canvas>
+<div class="wrap hero-in">
+<h1 class="mega">Apps and games, built in Fort Wayne, Indiana.</h1>
+<p class="lede">Brow Industries LLC is an independent software company. This site is the home for the privacy policies, terms and support for everything we publish.</p>
+<a class="cue" href="#apps"><span>See the apps</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4v15m0 0l-6-6m6 6l6-6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+<span>Don&#x27;t Let Go</span><i></i><span>RealtyCalc</span><i></i><span>Verdis</span><i></i><span>TurfTrace</span><i></i><span>Downcut</span><i></i><span>Don&#x27;t Let Go</span><i></i><span>RealtyCalc</span><i></i><span>Verdis</span><i></i><span>TurfTrace</span><i></i><span>Downcut</span><i></i><span>Don&#x27;t Let Go</span><i></i><span>RealtyCalc</span><i></i><span>Verdis</span><i></i><span>TurfTrace</span><i></i><span>Downcut</span><i></i><span>Don&#x27;t Let Go</span><i></i><span>RealtyCalc</span><i></i><span>Verdis</span><i></i><span>TurfTrace</span><i></i><span>Downcut</span><i></i>
+</div></div>
+
+<section class="stack" id="apps" aria-label="Our apps">
+
+<article class="card card-dlg" style="--i:0"><div class="card-in">
+<div class="card-head"><h2 class="card-name">Don&#x27;t Let Go</h2><p class="card-kind">iPhone game</p><p class="card-desc">Hold the red button as long as you can.</p></div>
+<div class="viz viz-dlg">
+<div class="hold-read"><output class="hold-time">0.00</output><span class="hold-best">Best 0.00</span></div>
+<button class="hold" type="button" aria-label="Hold the red button"><span>Hold</span></button>
+</div>
+<div class="card-links"><a href="/dontletgo/privacy/" aria-label="Don&#x27;t Let Go privacy">Privacy</a><a href="/dontletgo/terms/" aria-label="Don&#x27;t Let Go terms">Terms</a><a href="/support/" aria-label="Don&#x27;t Let Go support">Support</a></div>
+</div></article>
+
+<article class="card card-calc" style="--i:1"><div class="card-in">
+<div class="card-head"><h2 class="card-name">RealtyCalc</h2><p class="card-kind">iPhone app</p><p class="card-desc">Real estate investment calculators.</p></div>
+<div class="viz viz-calc">
+<div class="calc-out"><span>Monthly payment</span><output class="calc-pay">$1,770</output></div>
+<label class="calc-row"><span>Price <b class="calc-price">$350,000</b></span><input class="calc-in-price" type="range" min="100000" max="1000000" step="5000" value="350000"></label>
+<label class="calc-row"><span>Rate <b class="calc-rate">6.5%</b></span><input class="calc-in-rate" type="range" min="3" max="10" step="0.125" value="6.5"></label>
+<p class="calc-note">30-year fixed, 20% down</p>
+</div>
+<div class="card-links"><a href="/realtycalc/privacy/" aria-label="RealtyCalc privacy">Privacy</a><a href="/realtycalc/terms/" aria-label="RealtyCalc terms">Terms</a><a href="/support/" aria-label="RealtyCalc support">Support</a></div>
+</div></article>
+
+<article class="card card-verdis" style="--i:2"><div class="card-in">
+<div class="card-head"><h2 class="card-name">Verdis</h2><p class="card-kind">Business software</p><p class="card-desc">Software for running a landscaping business.</p></div>
+<div class="viz viz-verdis" aria-hidden="true"><div class="lawn"><div class="mower"></div></div></div>
+<div class="card-links"><a href="https://getverdis.com/privacy-policy/" aria-label="Verdis privacy">Privacy</a><a href="https://getverdis.com/terms/" aria-label="Verdis terms">Terms</a><a href="https://getverdis.com/" aria-label="Verdis website">Website</a></div>
+</div></article>
+
+<article class="card card-turf" style="--i:3"><div class="card-in">
+<div class="card-head"><h2 class="card-name">TurfTrace</h2><p class="card-kind">Verdis app</p><p class="card-desc">A companion app from Verdis for landscaping companies.</p></div>
+<div class="viz viz-turf" aria-hidden="true">
+<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet">
+<path class="turf-fill" d="M46 196 L70 62 L188 34 L246 88 L352 70 L366 190 L230 232 Z"/>
+<path class="turf-line" pathLength="1" d="M46 196 L70 62 L188 34 L246 88 L352 70 L366 190 L230 232 Z"/>
+<g class="turf-pts"><circle cx="46" cy="196" r="7"/><circle cx="70" cy="62" r="7"/><circle cx="188" cy="34" r="7"/><circle cx="246" cy="88" r="7"/><circle cx="352" cy="70" r="7"/><circle cx="366" cy="190" r="7"/><circle cx="230" cy="232" r="7"/></g>
+</svg>
+</div>
+<div class="card-links"><a href="https://getverdis.com/privacy-policy/" aria-label="TurfTrace privacy">Privacy</a><a href="https://getverdis.com/terms/" aria-label="TurfTrace terms">Terms</a><a href="https://getverdis.com/contact/" aria-label="TurfTrace support">Support</a></div>
+</div></article>
+
+<article class="card card-down" style="--i:4"><div class="card-in">
+<div class="card-head"><h2 class="card-name">Downcut</h2><p class="card-kind">Game</p><p class="card-desc">A game from Brow Industries.</p></div>
+<div class="viz viz-down"><button class="cut" type="button" aria-label="Cut the block"><span class="half half-l"></span><span class="half half-r"></span><span class="blade"></span></button></div>
+<div class="card-links"><a href="https://playdowncut.com/privacy/" aria-label="Downcut privacy">Privacy</a><a href="https://playdowncut.com/support/" aria-label="Downcut support">Support</a><a href="https://playdowncut.com/" aria-label="Downcut website">Website</a></div>
+</div></article>
+
+</section>
+
 <section class="company" id="company"><div class="wrap">
 <h2 class="section-title">Company</h2>
 <div class="company-grid">
-<div><h3>Legal name</h3><p>Brow Industries LLC<br>An Indiana limited liability company</p></div>
-<div><h3>Mailing address</h3><p>429 E Dupont Rd, Unit #2135<br>Fort Wayne, IN 46825</p></div>
-<div><h3>Contact</h3><p><a href="mailto:abrow@onvergehq.com">abrow@onvergehq.com</a><br><a href="/support/">App support</a></p></div>
+<div class="rise"><h3>Legal name</h3><p>Brow Industries LLC<br>An Indiana limited liability company</p></div>
+<div class="rise"><h3>Mailing address</h3><p>429 E Dupont Rd, Unit #2135<br>Fort Wayne, IN 46825</p></div>
+<div class="rise"><h3>Contact</h3><p><a href="mailto:abrow@onvergehq.com">abrow@onvergehq.com</a><br><a href="/support/">App support</a></p></div>
 </div>
-</div></section>
+</div>
+<div class="wordmark" aria-hidden="true"><span>Brow Industries</span></div>
+</section>
 </main>
 <footer class="site-footer"><div class="wrap">
 <span>© 2026 Brow Industries LLC</span>
-<nav aria-label="Footer"><a href="/">Apps</a><a href="/support/">Support</a><a href="mailto:abrow@onvergehq.com">abrow@onvergehq.com</a></nav>
+<nav aria-label="Footer"><a href="/#apps">Apps</a><a href="/support/">Support</a><a href="mailto:abrow@onvergehq.com">abrow@onvergehq.com</a></nav>
 </div></footer>
+<script src="/assets/home.js" defer></script>
 </body>
 </html>

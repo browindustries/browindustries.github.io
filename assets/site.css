@@ -84,3 +84,15 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3
   .site-nav a{font-size:15px}
   .site-nav a[href="/#apps"]{display:none}
 }
+
+/* Page-to-page transitions */
+@view-transition{navigation:auto}
+.brand{view-transition-name:brand}
+@media(prefers-reduced-motion:no-preference){
+  ::view-transition-old(root){animation:vt-out .28s cubic-bezier(.4,0,1,1) both}
+  ::view-transition-new(root){animation:vt-in .5s cubic-bezier(.16,1,.3,1) both}
+  @keyframes vt-out{to{opacity:0;transform:translateY(-14px) scale(.985)}}
+  @keyframes vt-in{from{opacity:0;transform:translateY(26px)}}
+  .doc{animation:doc-in .6s cubic-bezier(.16,1,.3,1) both}
+  @keyframes doc-in{from{opacity:0;transform:translateY(18px)}}
+}
