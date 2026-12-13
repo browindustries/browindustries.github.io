@@ -46,6 +46,7 @@
 <p>When you photograph an appliance label or a breaker panel's card, the text is read on your iPhone using Apple's built-in text recognition. Those photos aren't sent to us or to anyone else.</p>
 <h2>2. Your home's portrait</h2>
 <p>Making a portrait is optional. If you choose to make one from a photo, the App first removes details embedded in the photo, such as where it was taken. It then sends the photo to our server, which passes it to <strong>Anthropic</strong>, whose AI model describes the house: for example its number of floors, roof shape, colors, and where the door is. That description comes back to your iPhone, and the App draws the portrait from it on your iPhone.</p>
+<p>To keep the service fair, our server counts how many portraits each copy of the App and each network asks for. The counts are kept under scrambled names that can't be turned back into your device or IP address, and they are deleted within about a month.</p>
 <p>Our server doesn't store the photo or the description. Like any internet request, the request includes your IP address and basic technical details, which our hosting provider may log to run and protect the service. Anthropic processes the photo to produce the description and may keep it for a limited time under its own policies. The App asks for your agreement before the first photo is sent. If you'd rather not send one, you can use one of the sample houses instead.</p>
 <p>Photograph only your own home, and avoid including people, vehicle plates or house numbers where you can.</p>
 <h2>3. Camera and photos</h2>
@@ -58,6 +59,7 @@
 <ul>
 <li><strong>Anthropic</strong>, for the portrait in section 2, and only when you make one from a photo</li>
 <li><strong>Vercel</strong>, which hosts the server that passes that photo along</li>
+<li><strong>Upstash</strong>, which holds the portrait counts described in section 2. It never receives a photo.</li>
 <li><strong>Apple</strong>, for app delivery and, if you take part in testing, TestFlight feedback and crash reports. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
 <li><strong>Authorities or others</strong>, when the law requires it or to protect someone's safety</li>
 </ul>
