@@ -57,6 +57,12 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 .card-links a.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}
 .card-links a:focus-visible,.hold:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
 .viz{position:relative;min-height:0;display:grid;place-items:center}
+.card-in{position:relative}
+.card-more{position:absolute;top:22px;right:20px;z-index:2;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;border:1.5px solid currentColor;color:var(--fg);transition:background .2s,color .2s,transform .45s var(--ease)}
+.card-more:hover{background:var(--fg);color:var(--bg);transform:rotate(45deg)}
+.card-more:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+@media(min-width:860px){.card-more{top:40px;right:40px;width:56px;height:56px}}
+@media(max-width:859px){.card-dlg .card-name{font-size:clamp(24px,8.1vw,84px)}}
 
 .card-dlg{--bg:#16090b;--fg:#fff3f1}
 .card-stapley{--bg:#f6eddc;--fg:#2b1b0e}
