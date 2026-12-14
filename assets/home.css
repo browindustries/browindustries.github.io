@@ -304,3 +304,6 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 }
 @media(prefers-reduced-motion:no-preference){html:has(body.home){scroll-behavior:smooth}}
 .home .company{scroll-margin-top:60px}
+
+.card-frontline{--bg:#101216;--fg:#f5f6f3}
+.viz-frontline{min-height:200px}.viz-frontline svg{width:100%;max-width:420px;height:auto}
