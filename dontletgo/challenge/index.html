@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Beat my time · Don’t Let Go</title>
+<meta property="og:title" content="Can you beat my time?">
+<meta property="og:description" content="Play the same challenge in Don’t Let Go on iPhone.">
+<meta property="og:image" content="https://browindustries.github.io/dontletgo/share.png">
+<meta name="theme-color" content="#0a0a0f">
+<style>
+body{background:radial-gradient(ellipse at 50% 25%,#300e12,transparent 60%),#0a0a0f;color:white;display:grid;place-items:center;min-height:100svh;margin:0;text-align:center;font:17px/1.45 system-ui,sans-serif}
+main{max-width:365px;padding:36px 22px}
+.dot{width:84px;height:84px;margin:16px auto 38px;background:radial-gradient(ellipse 48% 23% at 50% 23%,#ffb3ae,transparent 75%),#ef2924;border-radius:50%;box-shadow:inset 0 -6px 8px #b11916,0 0 0 5px #7d181c,0 0 0 19px #ff282820}
+h1{font-size:32px;letter-spacing:-.04em;line-height:1;margin:12px 0}
+b{color:#ffd761;font-size:13px;text-transform:uppercase;letter-spacing:.1em}
+output{font-size:clamp(50px,14vw,78px);letter-spacing:-.055em;font-weight:900;font-variant-numeric:tabular-nums}
+p{color:#c6c4ce;margin:12px auto 24px;max-width:315px}
+a{color:#fff;display:block;padding:14px;font-weight:700;text-underline-offset:4px}
+#play{background:#dd2521;border-radius:16px;text-decoration:none}
+[hidden]{display:none}
+small{display:block;color:#aaa8b6;margin-top:12px;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<div class="dot"></div>
+<b>Don’t Let Go · Friend challenge</b>
+<h1 id="title">Challenge unavailable</h1>
+<output id="time"></output>
+<p id="explain">Ask your friend to send the full link again. Make sure your app is up to date.</p>
+<a id="play" hidden>Open in Don’t Let Go</a>
+<a href="https://apps.apple.com/us/app/dont-let-go-hold-on/id6845784035">View on the App Store</a>
+<small id="help" hidden>Requires an iPhone build with Friend Challenges. After installing or updating, return to this message and tap the link again.</small>
+<noscript>Open the invitation in the iPhone app or enable JavaScript to see the time.</noscript>
+</main>
+<script>
+const fields = new URLSearchParams(location.search);
+const decimal = /^(0|[1-9][0-9]{0,19})$/;
+const valid = location.search.length <= 128 && !location.hash &&
+  Array.from(fields).length === 4 &&
+  ['v','s','y','t'].every(k => fields.has(k) && decimal.test(fields.get(k))) &&
+  fields.get('v') === '1' && BigInt(fields.get('s')) <= 18446744073709551615n &&
+  Number(fields.get('y')) >= 92 && Number(fields.get('y')) <= 504 &&
+  Number(fields.get('t')) >= 1 && Number(fields.get('t')) <= 60000;
+if (valid) {
+  const total = Number(fields.get('t'));
+  const minutes = Math.floor(total / 6000);
+  const seconds = Math.floor(total / 100) % 60;
+  const pad = v => String(v).padStart(2, '0');
+  document.getElementById('title').textContent = 'Can you beat';
+  document.getElementById('time').textContent =
+    (minutes ? minutes + ':' + pad(seconds) : seconds) + '.' + pad(total % 100) + '?';
+  document.getElementById('explain').textContent = 'Hold the button and follow the same course your friend played. No saves.';
+  const button = document.getElementById('play');
+  button.href = 'dontletgo://challenge?' + fields.toString();
+  button.hidden = document.getElementById('help').hidden = false;
+}
+</script>
+</body>
+</html>
