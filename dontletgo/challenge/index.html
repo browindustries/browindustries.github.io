@@ -39,10 +39,11 @@ small{display:block;color:#aaa8b6;margin-top:12px;font-size:14px}
 <script>
 const fields = new URLSearchParams(location.search);
 const decimal = /^(0|[1-9][0-9]{0,19})$/;
+const fastDaily = fields.get('v') === '2' && fields.get('y') === '250';
 const valid = location.search.length <= 128 && !location.hash &&
   Array.from(fields).length === 4 &&
   ['v','s','y','t'].every(k => fields.has(k) && decimal.test(fields.get(k))) &&
-  fields.get('v') === '1' && BigInt(fields.get('s')) <= 18446744073709551615n &&
+  (fields.get('v') === '1' || fastDaily) && BigInt(fields.get('s')) <= 18446744073709551615n &&
   Number(fields.get('y')) >= 92 && Number(fields.get('y')) <= 504 &&
   Number(fields.get('t')) >= 1 && Number(fields.get('t')) <= 60000;
 if (valid) {
@@ -54,6 +55,10 @@ if (valid) {
   document.getElementById('time').textContent =
     (minutes ? minutes + ':' + pad(seconds) : seconds) + '.' + pad(total % 100) + '?';
   document.getElementById('explain').textContent = 'Hold the button and follow the same course your friend played. No saves.';
+  if (fastDaily) {
+    document.getElementById('explain').textContent = 'Replay your friend’s faster Daily course. Follow the button and watch for the first trick at 6 seconds.';
+    document.getElementById('help').textContent = 'Requires the faster Daily update on iPhone. After updating, come back and open this same link.';
+  }
   const button = document.getElementById('play');
   button.href = 'dontletgo://challenge?' + fields.toString();
   button.hidden = document.getElementById('help').hidden = false;
