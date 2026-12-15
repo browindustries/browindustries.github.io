@@ -2,7 +2,7 @@
   "applinks": {
     "details": [{
       "appIDs": ["22GGVV3B63.com.browindustries.dontletgo"],
-      "components": [{ "/": "/dontletgo/challenge/" }]
+      "components": [{ "/": "/dontletgo/challenge/" }, { "/": "/dontletgo/party/" }]
     }]
   }
 }
