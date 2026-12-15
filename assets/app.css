@@ -10,6 +10,9 @@
 .app-hero .card-name{font-size:clamp(40px,10.5vw,96px);white-space:normal}
 .app-hero .card-desc{font-size:clamp(19px,2.300vw,24px);max-width:24em}
 .app-hero .viz{min-height:340px}
+.app-hero .card-icon{width:clamp(72px,20vw,96px);margin-bottom:20px}
+.more i{display:block;width:44px;aspect-ratio:1;border-radius:22.5%;background:center/cover;box-shadow:0 0 0 1px rgba(0,0,0,.1)}
+.more-top{display:flex;flex-direction:column;gap:14px}
 .crumb-back{display:inline-flex;align-items:center;gap:6px;margin:0 0 22px;color:var(--fg);opacity:.68;font-size:14.5px;font-weight:700;text-decoration:none;transition:opacity .2s}
 .crumb-back:hover{opacity:1}
 
@@ -87,6 +90,7 @@
 @keyframes sp-shake{20%{transform:translateX(-7px)}45%{transform:translateX(6px)}70%{transform:translateX(-3px)}}
 
 @media(min-width:860px){
+  .app-hero .card-icon{width:112px;margin-bottom:24px}
   .app-hero .card-in{padding:56px 48px 60px;grid-template-rows:minmax(0,1fr) auto;gap:34px 56px;min-height:min(calc(100svh - 69px),860px)}
   .app-hero .card-head{align-self:center}
   .app-hero .viz{min-height:520px}
