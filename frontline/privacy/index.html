@@ -32,52 +32,70 @@
 <main class="wrap"><article class="doc">
 <p class="crumb"><a href="/frontline/">Frontline AI</a></p>
 <h1>Frontline AI Privacy Policy</h1>
-<p>Last updated: December 14, 2026</p>
-<p>Frontline AI ("the App") is made by <strong>Brow Industries LLC</strong>, an Indiana limited liability company ("we", "us"). It guides dealership staff through a consistent set of vehicle photos. This policy explains what information the App uses, who receives it, and the choices you have.</p>
+<p>Last updated: December 16, 2026</p>
+<p>Frontline AI ("the App") is made by <strong>Brow Industries LLC</strong>, an Indiana limited liability company ("we", "us"). It guides dealership staff through a consistent set of vehicle photos. This policy covers the App and the store account page on our website. It explains what information they use, who receives it, and the choices you have.</p>
 <h2>The short version</h2>
 <ul>
-<li>There is no account or sign-in, and we don't collect your name, email or contacts.</li>
-<li>Your photos, your dealership's details and your cars stay on your phone. They are not uploaded to us, and we can't see them.</li>
-<li>Photos are checked and enhanced on the phone itself. No photo is sent to a server for processing.</li>
-<li>The only thing the App sends out is a vehicle's VIN, to a U.S. government service that returns the year, make and model.</li>
-<li>There are no ads, no analytics of our own, and no tracking across other companies' apps or websites.</li>
-<li>The subscription is handled by Apple. We never see your payment details.</li>
+<li>Your store signs up on our website. We keep its name, its team's email addresses, its plan and the VINs it puts in the studio.</li>
+<li>Your photos and cars stay on your phone unless you put a car in the studio.</li>
+<li>If you do, that car's photos go through our server to OpenAI to swap the background, after you allow it. If your store uses its own OpenAI key, they go straight to OpenAI instead.</li>
+<li>We don't keep your photos. Pictures OpenAI makes for a car are deleted from our server after about a day.</li>
+<li>Each VIN you look up goes to a U.S. government service that returns the year, make and model.</li>
+<li>Stripe takes the payments. We never see a full card number.</li>
+<li>There are no ads, no analytics of how you use the App, and no tracking across other companies' apps or websites.</li>
 <li>We don't sell personal information, and we don't share it for cross-context behavioral advertising.</li>
 </ul>
 <h2>1. What you enter</h2>
-<p>During setup the App asks for your dealership's name, its website, the listing tool you use and, optionally, your name. For each car it stores the VIN, the vehicle details you confirm (year, make, model, trim and similar), an optional stock number and the name of the person who shot it. All of this is stored only on your phone. None of it is sent to us.</p>
+<p>During setup the App asks for your dealership's name, its website, the listing tool you use and, optionally, your name. For each car it stores the VIN, the vehicle details you confirm (year, make, model, trim and similar), an optional stock number and the name of the person who shot it. This is stored on your phone. The only part we receive is the VIN of a car you put in the studio through our server. See section 5.</p>
 <h2>2. Camera and photos</h2>
-<p>The App uses the camera to scan a VIN barcode and to take vehicle photos. Photos are stored inside the App on your phone. The App looks at the camera view and at each photo, on the phone, to check that the vehicle is framed correctly and to adjust lighting and glare. This happens entirely on the device.</p>
+<p>The App uses the camera to scan a VIN barcode and to take vehicle photos. Photos are stored inside the App on your phone. The App looks at the camera view and at each photo, on the phone, to check that the vehicle is framed correctly and to adjust lighting and glare. This happens entirely on the device. Studio is the one exception, described in section 5.</p>
 <p>When you tap <em>Save to Photos</em>, the App asks for access to your photo library so it can create an album for the car and add that car's photos in order. It uses that access only to add, order and replace its own photos in those albums. It does not read, copy or upload your other photos. Photos may contain whatever is in front of the camera, such as license plates, people or buildings; where they go after they leave the App is up to you.</p>
 <h2>3. Motion sensors</h2>
 <p>The App reads the phone's motion sensors to show a level line and to tell which way the camera is pointing as you walk around a vehicle. This is used on the phone at that moment and is not stored or sent anywhere.</p>
 <h2>4. VIN lookup</h2>
 <p>When you scan or type a VIN, the App sends that VIN to the vehicle database run by the U.S. National Highway Traffic Safety Administration (NHTSA) to look up the year, make, model and other vehicle details. As with any internet request, NHTSA's servers receive your IP address. The request contains nothing else about you or your dealership. See the <a href="https://www.nhtsa.gov/privacy-policy">NHTSA privacy policy</a>.</p>
-<h2>5. Subscription</h2>
-<p>The subscription and its free trial are bought through Apple's In-App Purchase. Apple processes the payment and tells the App on your phone whether the subscription is active. We don't receive your name, your Apple Account or your payment details. Apple gives us sales reports that don't identify you.</p>
-<h2>6. Who receives information</h2>
+<h2>5. Studio backgrounds (optional)</h2>
+<p>Studio replaces the background of a car's photos. It runs only when you start it on a car, and the App asks for your permission before the first photo is sent.</p>
 <ul>
-<li><strong>Apple</strong>, for app delivery and the subscription and, if you take part in testing or have chosen to share analytics with developers, TestFlight feedback and crash reports. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
+<li><strong>What is sent to OpenAI.</strong> A small copy of the car's photos, to see whether any background shows, and larger copies of the photos that need work. They show whatever is in the shot, which can include license plates, paperwork or people. Location and camera details are removed first.</li>
+<li><strong>Through our server.</strong> Photos travel through our server, which runs on Google Cloud, and on to OpenAI. The server also receives the VIN, so each car is counted once. It does not store the photos you send. It keeps the pictures OpenAI returns for about a day, in case your phone loses its connection, and then deletes them.</li>
+<li><strong>With your store's own OpenAI key.</strong> Photos go straight from the phone to OpenAI under your store's OpenAI account and its terms. Our server doesn't receive the photos or the VIN for those cars. The key is kept in the phone's secure storage and is sent only to OpenAI. Signing out removes it from the phone.</li>
+</ul>
+<p>OpenAI says it does not use data sent through its API to train its models unless the customer opts in, which we have not done. If your store uses its own key, its own OpenAI settings apply. It may keep that data for up to 30 days to check for abuse, or longer where the law or safety requires it. See <a href="https://developers.openai.com/api/docs/guides/your-data">how OpenAI handles API data</a>.</p>
+<h2>6. Store accounts and payments</h2>
+<ul>
+<li><strong>Your login.</strong> A manager signs the store up and adds staff by email address. Google's sign-in service stores the email address and a protected form of the password, and sends the emails for choosing a password. We never see the password.</li>
+<li><strong>What we keep.</strong> Our server stores the store's name, the email address and role of each person on its team, its plan and billing status, and the VINs it put in the studio. Managers can see everyone on their team. Server logs, which include IP addresses, are kept for about 30 days.</li>
+<li><strong>Payments.</strong> Stores pay on our website through Stripe. Stripe collects the card and billing details. We give Stripe the store's name and the manager's email address, and the VIN of each car billed as an extra. Stripe gives us the plan, payment status, invoices and limited card details, such as the last four digits. Nothing is sold in the App.</li>
+</ul>
+<h2>7. Who receives information</h2>
+<ul>
+<li><strong>Apple</strong>, for app delivery and, if you take part in testing or have chosen to share analytics with developers, TestFlight feedback and crash reports. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</li>
 <li><strong>NHTSA</strong>, which receives each VIN you look up, as described in section 4.</li>
+<li><strong>OpenAI</strong>, which receives photos of cars you put in the studio, as described in section 5. See the <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a>.</li>
+<li><strong>Google Cloud</strong>, which hosts our server and handles sign-in. See the <a href="https://cloud.google.com/terms/cloud-privacy-notice">Google Cloud Privacy Notice</a>.</li>
+<li><strong>Stripe</strong>, which handles payments, as described in section 6. See the <a href="https://stripe.com/privacy">Stripe Privacy Policy</a>.</li>
+<li><strong>Your store's managers</strong>, who can see the team's email addresses and how many cars were used.</li>
 <li><strong>Whoever you choose</strong>. Photos you save to your photo library, upload to a listing tool or share go where you send them, under that service's own terms. If you use iCloud Photos, Apple stores them in your own iCloud.</li>
 <li><strong>Authorities or others</strong>, when the law requires it or to protect someone's safety.</li>
 </ul>
-<h2>7. Keeping and deleting</h2>
+<h2>8. Keeping and deleting</h2>
 <ul>
 <li>Cars and photos stay in the App until you delete the car in the App or delete the App. The App reminds you to delete a car once its photos are saved.</li>
 <li>Photos you have saved to your photo library stay there until you delete them in the Photos app.</li>
-<li>Deleting the App removes everything it stored on that phone, including your dealership's details.</li>
-<li>We hold no copy of your photos, cars or dealership details, so there is nothing for us to delete on your behalf.</li>
+<li>Deleting the App removes the cars, photos and dealership details it stored on that phone. Your sign-in is in the phone's Keychain and can remain there. Sign out first to remove it.</li>
+<li>You can delete your login in the App, under Settings, Store account. That removes your email address from your store and from the sign-in service. If you are the store's only manager, its plan stops renewing.</li>
+<li>We keep a store's account while it has one, and billing records for as long as tax and accounting rules require. Email us to have the store's account deleted.</li>
 </ul>
-<h2>8. Children</h2>
+<h2>9. Children</h2>
 <p>The App is a business tool for dealership staff. It is not directed to children under 13, and we don't knowingly collect personal information from them.</p>
-<h2>9. Your rights</h2>
-<p>Depending on where you live, you may have rights to access, correct, delete, receive a copy of, or object to the use of your personal information. Because the App keeps your information on your phone, you control it directly. Email us with any request or question. We won't treat you differently for asking.</p>
-<h2>10. Security</h2>
-<p>What the App stores is protected by your phone's own security, including its passcode and encryption. The VIN lookup is sent over an encrypted connection. No system is perfectly secure.</p>
-<h2>11. Changes to this policy</h2>
+<h2>10. Your rights</h2>
+<p>Depending on where you live, you may have rights to access, correct, delete, receive a copy of, or object to the use of your personal information. Most of your information is on your phone, where you control it directly. For what our server holds, email us with any request or question. We won't treat you differently for asking.</p>
+<h2>11. Security</h2>
+<p>What the App stores is protected by your phone's own security, including its passcode and encryption. Everything the App sends goes over an encrypted connection. No system is perfectly secure.</p>
+<h2>12. Changes to this policy</h2>
 <p>If we change this policy, for example because a later version of the App adds a feature that uses information differently, we'll post the new version here and update the date above.</p>
-<h2>12. Contact</h2>
+<h2>13. Contact</h2>
 <p>Brow Industries LLC<br />
 429 E Dupont Rd, Unit #2135, Fort Wayne, IN 46825<br />
 <a href="mailto:abrow@onvergehq.com">abrow@onvergehq.com</a></p>
