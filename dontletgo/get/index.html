@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get Don’t Let Go · Free on iPhone and Android</title>
+<meta name="description" content="Hold the button. Never let go. Free on the App Store and Google Play.">
+<meta property="og:title" content="Don’t Let Go: how long can you hold on?">
+<meta property="og:description" content="Hold the button. Never let go. Free on the App Store and Google Play.">
+<meta property="og:image" content="https://browindustries.github.io/dontletgo/share.png">
+<meta property="og:url" content="https://browindustries.github.io/dontletgo/get/">
+<link rel="canonical" href="https://browindustries.github.io/dontletgo/get/">
+<link rel="icon" href="/assets/favicon.svg">
+<meta name="theme-color" content="#0a0a0f">
+<style>
+body{background:radial-gradient(ellipse at 50% 22%,#300e12,transparent 60%),#0a0a0f;color:#fff;display:grid;place-items:center;min-height:100svh;margin:0;text-align:center;font:17px/1.45 system-ui,-apple-system,sans-serif}
+main{max-width:380px;width:100%;box-sizing:border-box;padding:36px 22px}
+img{width:112px;height:112px;border-radius:26px;box-shadow:0 0 0 1px #ffffff14,0 18px 60px #ff282840}
+b{display:block;color:#ffd761;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin-top:26px}
+h1{font-size:36px;letter-spacing:-.04em;line-height:1.02;margin:10px 0 12px}
+p{color:#c6c4ce;margin:0 auto 28px;max-width:315px}
+a.store{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;margin:12px 0;border-radius:16px;font-weight:700;font-size:18px;text-decoration:none;color:#fff;background:#1b1b24;border:1px solid #ffffff24}
+a.store.first{background:#dd2521;border-color:#dd2521;order:-1}
+a.store svg{width:24px;height:24px;fill:currentColor;flex:none}
+a.store span{text-align:left;line-height:1.15}
+a.store small{display:block;font-weight:500;font-size:12px;opacity:.8}
+.stores{display:flex;flex-direction:column}
+footer{margin-top:26px;font-size:13px;color:#8e8c9a}
+footer a{color:#aaa8b6;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<img src="/assets/icons/dontletgo.png" alt="Don’t Let Go app icon" width="112" height="112">
+<b>Free game</b>
+<h1>How long can you hold on?</h1>
+<p>Hold the button. Never let go. It moves, it blinks, it lies to you.</p>
+<div class="stores">
+<a class="store" id="ios" href="https://apps.apple.com/us/app/dont-let-go-hold-on/id6845784035"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.62 1.1 8.79.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.71.71 2.87.69 1.19-.02 1.94-1.08 2.66-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.3-3.54zM14.2 6.1c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.24z"/></svg><span><small>Download on the</small>App Store</span></a>
+<a class="store" id="android" href="https://play.google.com/store/apps/details?id=com.browindustries.dontletgo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.500v17a1 1 0 0 0 1.500.900l14-8.500a1 1 0 0 0 0-1.700l-14-8.500A1 1 0 0 0 6 3.500z"/></svg><span><small>Get it on</small>Google Play</span></a>
+</div>
+<footer>Made by <a href="/">Brow Industries</a> · <a href="/dontletgo/privacy/">Privacy</a> · <a href="/dontletgo/terms/">Terms</a></footer>
+</main>
+<script>
+// Put the visitor's own store first. Both buttons always stay visible.
+const ua = navigator.userAgent;
+const pick = /Android/i.test(ua) ? 'android' : 'ios';
+document.getElementById(pick).classList.add('first');
+</script>
+</body>
+</html>
