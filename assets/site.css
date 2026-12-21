@@ -16,10 +16,8 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3
 .site-header{border-bottom:1px solid var(--line)}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
 .brand{white-space:nowrap;display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none}
-.brand-mark{width:31px;height:31px;flex:none;fill:var(--cobalt);stroke:var(--cobalt);stroke-width:3;stroke-linejoin:round}
-.brand-word{display:grid;justify-items:start;line-height:1}
-.brand-word b{font-weight:900;font-stretch:120%;font-size:19px;letter-spacing:.005em}
-.brand-word i{margin-top:3px;font-style:normal;font-weight:700;font-size:7.4px;letter-spacing:.235em;text-transform:uppercase}
+.brand-lockup{display:block;width:132px;height:auto;aspect-ratio:340/100;flex:none;color:var(--ink)}
+@media(max-width:460px){.brand-lockup{width:clamp(103px,30vw,124px)}}
 .site-nav{display:flex;gap:26px}
 .site-nav a{color:var(--muted);text-decoration:none;font-size:15.5px;font-weight:500}
 .site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--ink)}
