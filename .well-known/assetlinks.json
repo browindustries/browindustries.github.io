@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.browindustries.dontletgo",
+    "sha256_cert_fingerprints": [
+      "C5:AB:F2:3A:DF:40:6C:8C:EE:67:79:54:EB:8F:EE:62:AD:64:CA:4D:3C:62:68:A8:63:10:7A:27:7B:B2:95:5D",
+      "52:25:0F:F8:AA:D3:81:30:93:C7:0F:F9:22:69:BB:DC:5F:A6:CA:0F:BF:E2:70:39:51:2E:F9:7E:D2:5F:DC:A7"
+    ]
+  }
+}]
