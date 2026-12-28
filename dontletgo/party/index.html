@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <title>Join my party · Don’t Let Go</title>
 <meta property="og:title" content="Join my Don’t Let Go party">
-<meta property="og:description" content="Last finger standing. Everyone plays the same course on their own iPhone.">
+<meta property="og:description" content="Last finger standing. Everyone plays the same course on their own phone, iPhone or Android.">
 <meta property="og:image" content="https://browindustries.github.io/dontletgo/share.png">
 <meta name="theme-color" content="#0a0a0f">
 <style>
@@ -32,9 +32,10 @@ small{display:block;color:#aaa8b6;margin-top:12px;font-size:14px}
 <output id="code"></output>
 <p id="explain">Ask your host to send the full link again, or type their six-character code in the app.</p>
 <a id="play" hidden>Open in Don’t Let Go</a>
-<a href="https://apps.apple.com/us/app/dont-let-go-hold-on/id6845784035">View on the App Store</a>
-<small id="help" hidden>Party needs the newest Don’t Let Go on iPhone. After installing or updating, come back and tap the link again. Codes work for ten minutes.</small>
-<noscript>Open the invitation on an iPhone with Don’t Let Go installed.</noscript>
+<a id="ios" href="https://apps.apple.com/us/app/dont-let-go-hold-on/id6845784035">View on the App Store</a>
+<a id="android" href="https://play.google.com/store/apps/details?id=com.browindustries.dontletgo">View on Google Play</a>
+<small id="help" hidden>Party needs the newest Don’t Let Go. After installing or updating, come back and tap the link again. Codes work for ten minutes.</small>
+<noscript>Open the invitation on a phone with Don’t Let Go installed.</noscript>
 </main>
 <script>
 const fields = new URLSearchParams(location.search);
@@ -49,6 +50,9 @@ if (valid) {
   button.href = 'dontletgo://party?c=' + code;
   button.hidden = document.getElementById('help').hidden = false;
 }
+// Show only this phone's store. A computer, or a browser we can't place, keeps both.
+if (/Android/i.test(navigator.userAgent)) document.getElementById('ios').hidden = true;
+else if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) document.getElementById('android').hidden = true;
 </script>
 </body>
 </html>

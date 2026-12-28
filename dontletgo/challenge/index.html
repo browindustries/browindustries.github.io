@@ -7,7 +7,7 @@
 <meta name="referrer" content="no-referrer">
 <title>Beat my time · Don’t Let Go</title>
 <meta property="og:title" content="Can you beat my time?">
-<meta property="og:description" content="Play the same challenge in Don’t Let Go on iPhone.">
+<meta property="og:description" content="Play the same challenge in Don’t Let Go on iPhone or Android.">
 <meta property="og:image" content="https://browindustries.github.io/dontletgo/share.png">
 <meta name="theme-color" content="#0a0a0f">
 <style>
@@ -32,18 +32,22 @@ small{display:block;color:#aaa8b6;margin-top:12px;font-size:14px}
 <output id="time"></output>
 <p id="explain">Ask your friend to send the full link again. Make sure your app is up to date.</p>
 <a id="play" hidden>Open in Don’t Let Go</a>
-<a href="https://apps.apple.com/us/app/dont-let-go-hold-on/id6845784035">View on the App Store</a>
-<small id="help" hidden>Requires an iPhone build with Friend Challenges. After installing or updating, return to this message and tap the link again.</small>
-<noscript>Open the invitation in the iPhone app or enable JavaScript to see the time.</noscript>
+<a id="ios" href="https://apps.apple.com/us/app/dont-let-go-hold-on/id6845784035">View on the App Store</a>
+<a id="android" href="https://play.google.com/store/apps/details?id=com.browindustries.dontletgo">View on Google Play</a>
+<small id="help" hidden>Needs the newest Don’t Let Go. After installing or updating, return to this message and tap the link again.</small>
+<noscript>Open the invitation in the app or enable JavaScript to see the time.</noscript>
 </main>
 <script>
 const fields = new URLSearchParams(location.search);
 const decimal = /^(0|[1-9][0-9]{0,19})$/;
+// The app's course versions that can be shared: Endless keeps adding new ones.
+// Not 2 (Daily, checked below), 3 and 6 (Party) or 11 (Battles).
+const endless = ['1', '4', '5', '7', '8', '9', '10'].includes(fields.get('v'));
 const fastDaily = fields.get('v') === '2' && fields.get('y') === '250';
 const valid = location.search.length <= 128 && !location.hash &&
   Array.from(fields).length === 4 &&
   ['v','s','y','t'].every(k => fields.has(k) && decimal.test(fields.get(k))) &&
-  (fields.get('v') === '1' || fastDaily) && BigInt(fields.get('s')) <= 18446744073709551615n &&
+  (endless || fastDaily) && BigInt(fields.get('s')) <= 18446744073709551615n &&
   Number(fields.get('y')) >= 92 && Number(fields.get('y')) <= 504 &&
   Number(fields.get('t')) >= 1 && Number(fields.get('t')) <= 60000;
 if (valid) {
@@ -57,12 +61,15 @@ if (valid) {
   document.getElementById('explain').textContent = 'Hold the button and follow the same course your friend played. No saves.';
   if (fastDaily) {
     document.getElementById('explain').textContent = 'Replay your friend’s faster Daily course. Follow the button and watch for the first trick at 6 seconds.';
-    document.getElementById('help').textContent = 'Requires the faster Daily update on iPhone. After updating, come back and open this same link.';
+    document.getElementById('help').textContent = 'Needs the newest Don’t Let Go. After installing or updating, come back and open this same link.';
   }
   const button = document.getElementById('play');
   button.href = 'dontletgo://challenge?' + fields.toString();
   button.hidden = document.getElementById('help').hidden = false;
 }
+// Show only this phone's store. A computer, or a browser we can't place, keeps both.
+if (/Android/i.test(navigator.userAgent)) document.getElementById('ios').hidden = true;
+else if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) document.getElementById('android').hidden = true;
 </script>
 </body>
 </html>
