@@ -1,0 +1,36 @@
+# BROW Industries (https://browindustries.dev)
+# LLM directory: https://browindustries.dev/llms.txt
+# Full LLM reference: https://browindustries.dev/llms-full.txt
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /dontletgo/challenge/
+Disallow: /dontletgo/party/
+
+# AI search & assistant crawlers welcome
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://browindustries.dev/sitemap.xml

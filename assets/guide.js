@@ -44,22 +44,35 @@
     new IntersectionObserver(es => { ctaVisible = es[0].isIntersecting; syncFloat(); }, { threshold: 0.1 }).observe(cta);
   }
 
-  // Copy page link buttons
+  // Native OS Share Sheet (navigator.share) with clipboard fallback
   const shareUrl = $('link[rel="canonical"]')?.href || location.href.split('#')[0];
-  $$('[data-copy-link]').forEach(btn => {
+  const shareTitle = $('meta[property="og:title"]')?.content || document.title;
+  const shareText = $('meta[property="og:description"]')?.content || 'Free 8-page AI prompt guide from BROW Industries.';
+  $$('[data-share-page], [data-copy-link]').forEach(btn => {
     const label = btn.querySelector('span');
     const orig = label ? label.textContent : btn.textContent;
     let timer;
+    const flash = msg => {
+      if (label) label.textContent = msg;
+      else btn.textContent = msg;
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        if (label) label.textContent = orig;
+        else btn.textContent = orig;
+      }, 2000);
+    };
     btn.addEventListener('click', async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
+          return;
+        } catch (err) {
+          if (err && err.name === 'AbortError') return;
+        }
+      }
       try {
         await navigator.clipboard.writeText(shareUrl);
-        if (label) label.textContent = 'Link copied';
-        else btn.textContent = 'Link copied';
-        clearTimeout(timer);
-        timer = setTimeout(() => {
-          if (label) label.textContent = orig;
-          else btn.textContent = orig;
-        }, 2000);
+        flash('Link copied');
       } catch {
         prompt('Copy this link:', shareUrl);
       }

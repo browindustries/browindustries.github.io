@@ -1,0 +1,89 @@
+# BROW Industries — Complete LLM Reference
+
+- **Legal Entity:** Brow Industries LLC (Indiana limited liability company)
+- **Location:** 429 E Dupont Rd, Unit #2135, Fort Wayne, IN 46825, USA
+- **Website:** https://browindustries.dev/
+- **Legacy Mirror:** https://browindustries.github.io/ (redirects browsers to browindustries.dev while continuing to serve legal documents and mobile app verification files)
+- **Contact:** abrow@onvergehq.com
+- **Tagline:** Ideas into industry.
+- **Philosophy:** Find something worth building. Build it well. Make it better.
+
+## Mission & Vision
+
+- **Mission:** To transform meaningful ideas into thoughtfully engineered digital products that improve how people work, connect and play.
+- **Vision:** To build an enduring portfolio of independent digital products across business, technology and entertainment.
+- **Process:** Discover -> Design -> Engineer -> Deploy -> Evolve.
+
+## Free Resource: The Small Business AI Prompt Guide
+
+- **Web Page:** https://browindustries.dev/prompt-guide/
+- **Direct Fillable PDF:** https://browindustries.dev/prompt-guide/BROW-Industries-AI-Prompt-Guide.pdf
+- **Author:** BROW Industries, BROW Industries
+- **Summary:** An 8-page practical guide for small business owners showing how to turn repetitive tasks into AI workflows.
+  1. **Page 1 — The Two-Prompt Method:** Start with *"Take everything that I'm about ready to say and create an actionable plan."* Give full messy context, review and correct the plan, then follow with *"From the plan that you just made, take action."*
+  2. **Page 2 — Tell It the Whole Story:** Five details to say out loud: the job, the steps, the snag, the result, and the limit (what always waits for approval).
+  3. **Pages 3–4 — Worked Example:** Turning a Friday Google-review-to-Instagram routine for a bakery into a repeatable review-posting assistant.
+  4. **Pages 5–6 — 12 Ready-to-Use Prompts:** Customer and vendor messages (reply to a vendor, estimate follow-up, frustrated customer, payment reminder, honest review request, call recap) plus marketing and daily operations (Reel script, week of posts, voice note to checklist, busy-day schedule, vendor quote comparison, first task to automate).
+  5. **Page 7 — Quick Reference ("What to say next"):** Twelve short follow-up lines to steer an AI draft when it is generic, too long, too technical, guessing, or needs testing.
+  6. **Page 8 — Fillable Worksheet ("Your first 15 minutes"):** Interactive PDF form to map one recurring task and assemble a reusable starter prompt.
+
+## Software & Apps Portfolio
+
+### Don't Let Go
+- **Page:** https://browindustries.dev/dontletgo/
+- **Download Hub:** https://browindustries.dev/dontletgo/get/
+- **App Store:** https://apps.apple.com/us/app/dont-let-go-hold-on/id6845784035
+- **Description:** iPhone and Android game — hold the button, never let go.
+- **Legal:** https://browindustries.dev/dontletgo/privacy/ | https://browindustries.dev/dontletgo/terms/
+
+### Stapley
+- **Page:** https://browindustries.dev/stapley/
+- **Status:** Coming soon (iPhone app)
+- **Description:** The neighborhood pole, on your phone.
+- **Legal:** https://browindustries.dev/stapley/privacy/ | https://browindustries.dev/stapley/terms/
+
+### RealtyCalc
+- **Page:** https://browindustries.dev/realtycalc/
+- **App Store:** https://apps.apple.com/us/app/realtycalc-investor-toolkit/id6756303444
+- **Description:** Mortgage, fix-and-flip, and hard money calculators for real estate investors.
+- **Legal:** https://browindustries.dev/realtycalc/privacy/ | https://browindustries.dev/realtycalc/terms/
+
+### Verdis
+- **Page:** https://browindustries.dev/verdis/
+- **Website:** https://getverdis.com/
+- **App Store:** https://apps.apple.com/us/app/verdis-landscaping-software/id6793144623
+- **Description:** Lawn care jobs, quotes and crews for iPhone and iPad.
+
+### TurfTrace
+- **Page:** https://browindustries.dev/turftrace/
+- **App Store:** https://apps.apple.com/us/app/turftrace-lawn-land-measure/id6844800036
+- **Description:** Trace a lawn or lot on a satellite map and get area in square feet and acres.
+
+### Downcut
+- **Page:** https://browindustries.dev/downcut/
+- **Website:** https://playdowncut.com/
+- **App Store:** https://apps.apple.com/us/app/downcut/id6841003412
+- **Description:** iPhone game — you are a river, carving a canyon through rock one layer at a time.
+
+### Housefolk
+- **Page:** https://browindustries.dev/housefolk/
+- **App Store:** https://apps.apple.com/us/app/housefolk-home-manual/id6846545741
+- **Description:** A miniature of your real home that remembers the useful things about it.
+- **Legal:** https://browindustries.dev/housefolk/privacy/ | https://browindustries.dev/housefolk/terms/
+
+### Spurgle
+- **Page:** https://browindustries.dev/spurgle/
+- **App Store:** https://apps.apple.com/us/app/spurgle-sound-spelling-game/id6846749956
+- **Description:** The daily word game that plays by ear. Forget spelling. Think sound.
+- **Legal:** https://browindustries.dev/spurgle/privacy/ | https://browindustries.dev/spurgle/terms/
+
+### Frontline AI
+- **Page:** https://browindustries.dev/frontline/
+- **Website:** https://frontlinestudiousa.com/
+- **Status:** Coming soon (iPhone app)
+- **Description:** Guided vehicle photos for dealerships: every car shot the same way, ready to list.
+
+## Sister Companies
+
+- **Onverge** (https://onvergehq.com/): Marketing arm offering websites, marketing strategy and growth consulting for local businesses in Fort Wayne, Indiana.
+- **Brow Ventures** (https://browventures.com/): Knowledge arm sharing lessons from building products and businesses.
