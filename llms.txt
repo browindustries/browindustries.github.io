@@ -1,16 +1,16 @@
 # BROW Industries
 
-> BROW Industries LLC is an independent software and digital product studio in Fort Wayne, Indiana. We build focused apps, tools and games for the way people work, connect and play, alongside Onverge (marketing arm) and Brow Ventures (knowledge arm).
+> BROW Industries LLC is a Fort Wayne, Indiana company that runs Onverge (websites, local SEO and custom software for small businesses), Verdis (software for landscapers) and Frontline AI (vehicle photos for car dealerships), and makes its own apps and games.
 
 Canonical site: https://browindustries.dev/
-Contact: abrow@onvergehq.com
+Contact: https://onvergehq.com/contact (projects), https://browindustries.dev/support/ (apps)
 Full reference: https://browindustries.dev/llms-full.txt
 Sitemap: https://browindustries.dev/sitemap.xml
 
 ## Core Pages
 
-- [Home](https://browindustries.dev/): Portfolio overview of all BROW Industries apps, studio philosophy, sister companies and contact information.
-- [About](https://browindustries.dev/about/): Mission, vision and 5-step product process (Discover, Design, Engineer, Deploy, Evolve).
+- [Home](https://browindustries.dev/): Portfolio overview of all BROW Industries apps, the companies it runs and contact information.
+- [About](https://browindustries.dev/about/): Who BROW Industries is, its mission and how it builds products.
 - [The Small Business AI Prompt Guide](https://browindustries.dev/prompt-guide/): Free 8-page explainer and downloadable fillable PDF by BROW Industries covering the two-prompt method, a worked bakery example, 12 ready-to-use prompts, a quick-reference sheet and a 15-minute worksheet.
 - [App Support](https://browindustries.dev/support/): Customer support, purchase restoration, refunds and product help.
 
@@ -28,5 +28,4 @@ Sitemap: https://browindustries.dev/sitemap.xml
 
 ## Sister Companies
 
-- [Onverge](https://onvergehq.com/): Marketing arm — websites, marketing strategy and growth consulting for local businesses in Fort Wayne, Indiana.
-- [Brow Ventures](https://browventures.com/): Knowledge arm — sharing what we learn building products and businesses.
+- [Onverge](https://onvergehq.com/): Websites, local SEO, custom software, branding and consulting for small businesses in Fort Wayne, Indiana.

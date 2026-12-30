@@ -4,7 +4,7 @@
 - **Location:** 429 E Dupont Rd, Unit #2135, Fort Wayne, IN 46825, USA
 - **Website:** https://browindustries.dev/
 - **Legacy Mirror:** https://browindustries.github.io/ (redirects browsers to browindustries.dev while continuing to serve legal documents and mobile app verification files)
-- **Contact:** abrow@onvergehq.com
+- **Contact:** https://onvergehq.com/contact for projects, https://browindustries.dev/support/ for app support
 - **Tagline:** Ideas into industry.
 - **Philosophy:** Find something worth building. Build it well. Make it better.
 
@@ -12,7 +12,7 @@
 
 - **Mission:** To transform meaningful ideas into thoughtfully engineered digital products that improve how people work, connect and play.
 - **Vision:** To build an enduring portfolio of independent digital products across business, technology and entertainment.
-- **Process:** Discover -> Design -> Engineer -> Deploy -> Evolve.
+- **Process:** Find the problem, sketch it, build it, put it out there, keep at it.
 
 ## Free Resource: The Small Business AI Prompt Guide
 
@@ -86,4 +86,3 @@
 ## Sister Companies
 
 - **Onverge** (https://onvergehq.com/): Marketing arm offering websites, marketing strategy and growth consulting for local businesses in Fort Wayne, Indiana.
-- **Brow Ventures** (https://browventures.com/): Knowledge arm sharing lessons from building products and businesses.
