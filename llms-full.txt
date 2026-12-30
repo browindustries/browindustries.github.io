@@ -18,7 +18,7 @@
 
 - **Web Page:** https://browindustries.dev/prompt-guide/
 - **Direct Fillable PDF:** https://browindustries.dev/prompt-guide/BROW-Industries-AI-Prompt-Guide.pdf
-- **Author:** BROW Industries, BROW Industries
+- **Author:** BROW Industries
 - **Summary:** An 8-page practical guide for small business owners showing how to turn repetitive tasks into AI workflows.
   1. **Page 1 — The Two-Prompt Method:** Start with *"Take everything that I'm about ready to say and create an actionable plan."* Give full messy context, review and correct the plan, then follow with *"From the plan that you just made, take action."*
   2. **Page 2 — Tell It the Whole Story:** Five details to say out loud: the job, the steps, the snag, the result, and the limit (what always waits for approval).
