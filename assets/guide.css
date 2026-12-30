@@ -34,18 +34,26 @@ body.guide-page{--paper:#10141C;--band:#171c26;--ink:#F4F6F9;--body:#cdd4e0;--mu
 .overview-card p{margin:0;font-size:15px;line-height:1.45;color:var(--muted)}
 
 /* Sticky page jump bar */
-.page-nav-wrap{position:sticky;top:69px;z-index:40;background:rgba(16,20,28,.9);border-block:1px solid var(--line);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4)}
-.page-nav{display:flex;align-items:center;gap:8px;overflow-x:auto;padding:12px 24px;max-width:1040px;margin:0 auto;scrollbar-width:none}
+.page-nav-wrap{position:sticky;top:69px;z-index:40;background:rgba(16,20,28,.92);border-block:1px solid var(--line);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4)}
+.page-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:1160px;margin:0 auto;padding:10px 24px}
+.page-nav{display:flex;align-items:center;gap:7px;overflow-x:auto;min-width:0;scrollbar-width:none}
 .page-nav::-webkit-scrollbar{display:none}
-.page-nav a{flex:none;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:#171c26;color:var(--muted);font-size:13.5px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
+.page-nav a{flex:none;display:inline-flex;align-items:center;gap:5px;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:#171c26;color:var(--muted);font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
 .page-nav a b{color:#91A8FF;font-weight:800;font-variant-numeric:tabular-nums}
 .page-nav a:hover{color:var(--ink);border-color:rgba(145,168,255,.45);text-decoration:none}
 .page-nav a.active{background:#587CFF;border-color:#587CFF;color:#10141C}
 .page-nav a.active b{color:#10141C}
+.bar-tools{display:none;align-items:center;gap:10px;flex:none}
+.view-toggle{display:inline-flex;padding:3px;border-radius:999px;background:#171c26;border:1px solid var(--line)}
+.view-toggle button{padding:5px 11px;border:0;border-radius:999px;background:transparent;color:var(--muted);font:700 12.5px var(--sans);cursor:pointer;transition:background .2s,color .2s}
+.view-toggle button:hover{color:var(--ink)}
+.view-toggle button[aria-pressed="true"]{background:#273147;color:var(--ink)}
+.bar-dl{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#587CFF;color:#10141C;font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s var(--ease)}
+.bar-dl:hover{background:#7392ff;transform:translateY(-1px);text-decoration:none}
 
 /* Scrolling page sheets */
 .guide-pages{padding:44px 0 64px}
-.sheets{display:grid;grid-template-columns:minmax(0,1fr);gap:42px;max-width:860px;margin:0 auto}
+.sheets{display:grid;grid-template-columns:minmax(0,1fr);gap:42px;max-width:740px;margin:0 auto}
 .sheet{margin:0;min-width:0;scroll-margin-top:144px}
 .sheet-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin-bottom:12px;padding:0 4px}
 .sheet-label{display:flex;align-items:baseline;gap:10px;min-width:0}
@@ -103,19 +111,23 @@ body.guide-page{--paper:#10141C;--band:#171c26;--ink:#F4F6F9;--body:#cdd4e0;--mu
   .cta-box{padding:44px 44px;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:32px}
 }
 @media(min-width:960px){
-  .guide-hero{padding:84px 0 42px}
+  .guide-hero{padding:76px 0 40px}
   .overview-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .page-nav{justify-content:center;flex-wrap:wrap}
-  .sheets{gap:56px}
-  .sheet-frame{border-radius:20px}
+  .bar-tools{display:inline-flex}
+  .float-dl{display:none}
+  .sheets{gap:52px}
+  .guide-pages .wrap{max-width:1160px}
+  .sheets.is-spread{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1160px;gap:36px 26px}
+  .sheets.is-spread .sheet-title{font-size:15px}
+  .sheet-frame{border-radius:18px}
 }
-@media(max-width:680px){
+@media(max-width:780px){
   .page-nav-wrap{top:61px}
+  .page-bar{padding:10px 16px}
   .sheet{scroll-margin-top:128px}
 }
 @media(max-width:600px){
   .guide-hero{padding:44px 0 28px}
-  .page-nav{padding:10px 16px}
   .guide-pages{padding:32px 0 52px}
   .sheets{gap:32px}
   .sheet{scroll-margin-top:128px}

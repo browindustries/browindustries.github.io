@@ -26,9 +26,10 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3
 .site-header.nav-open .nav-toggle span{background:transparent}
 .site-header.nav-open .nav-toggle span::before{top:0;transform:rotate(45deg)}
 .site-header.nav-open .nav-toggle span::after{top:0;transform:rotate(-45deg)}
-.site-nav{display:flex;gap:26px}
-.site-nav a{color:var(--muted);text-decoration:none;font-size:15.5px;font-weight:500}
+.site-nav{display:flex;align-items:center;gap:22px}
+.site-nav a{display:inline-flex;align-items:center;gap:7px;color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
 .site-nav a:hover,.site-nav a[aria-current="page"]{color:var(--ink)}
+.nav-badge{display:inline-flex;align-items:center;padding:2px 7px;border-radius:999px;background:rgba(88,124,255,.16);color:var(--link);font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;line-height:1.25}
 
 /* Home */
 .hero{padding:84px 0 76px}
@@ -85,13 +86,14 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3
   .doc{padding:38px 0 60px}
   .site-nav{gap:20px}
 }
-@media(max-width:680px){
+@media(max-width:780px){
   .site-header .wrap{min-height:60px}
   .brand-lockup{width:118px;height:35px}
   .nav-toggle{display:inline-flex}
-  .site-nav{display:none;position:absolute;top:100%;left:0;right:0;z-index:60;flex-direction:column;gap:0;padding:8px 24px 18px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.22)}
+  .site-nav{display:none;position:absolute;top:100%;left:0;right:0;z-index:60;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 18px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 18px 40px rgba(0,0,0,.22)}
   .site-header.nav-open .site-nav{display:flex}
-  .site-nav a{display:flex;align-items:center;min-height:48px;font-size:17px;font-weight:600;border-bottom:1px solid var(--line)}
+  .site-nav a{display:flex;align-items:center;justify-content:space-between;min-height:48px;font-size:17px;font-weight:600;border-bottom:1px solid var(--line)}
+  .nav-badge{font-size:11.5px;padding:3px 9px}
   .site-nav a:last-child{border-bottom:0}
 }
 

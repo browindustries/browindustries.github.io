@@ -149,4 +149,20 @@
     else if (e.key === 'ArrowLeft') render(current - 1);
     else if (e.key === 'ArrowRight') render(current + 1);
   });
+
+  // Desktop 1-up / 2-up spread view toggle
+  const sheetsEl = $('.sheets');
+  const viewBtns = $$('[data-view]');
+  if (sheetsEl && viewBtns.length) {
+    const applyView = mode => {
+      const spread = mode === 'spread';
+      sheetsEl.classList.toggle('is-spread', spread);
+      viewBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === mode)));
+      try { sessionStorage.setItem('guide-view', mode); } catch {}
+    };
+    let saved = 'single';
+    try { saved = sessionStorage.getItem('guide-view') || 'single'; } catch {}
+    if (saved === 'spread') applyView('spread');
+    viewBtns.forEach(b => b.addEventListener('click', () => applyView(b.dataset.view)));
+  }
 })();

@@ -30,7 +30,7 @@
     }
   });
 
-  matchMedia('(min-width: 681px)').addEventListener('change', e => {
+  matchMedia('(min-width: 781px)').addEventListener('change', e => {
     if (e.matches) setOpen(false);
   });
 })();
