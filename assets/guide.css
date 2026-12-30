@@ -109,9 +109,12 @@ body.guide-page{--paper:#10141C;--band:#171c26;--ink:#F4F6F9;--body:#cdd4e0;--mu
   .sheets{gap:56px}
   .sheet-frame{border-radius:20px}
 }
+@media(max-width:680px){
+  .page-nav-wrap{top:61px}
+  .sheet{scroll-margin-top:128px}
+}
 @media(max-width:600px){
   .guide-hero{padding:44px 0 28px}
-  .page-nav-wrap{top:61px}
   .page-nav{padding:10px 16px}
   .guide-pages{padding:32px 0 52px}
   .sheets{gap:32px}
