@@ -16,15 +16,15 @@ Sitemap: https://browindustries.dev/sitemap.xml
 
 ## Products
 
-- [Don't Let Go](https://browindustries.dev/dontletgo/): iPhone and Android game — hold the button, never let go. ([Download](https://browindustries.dev/dontletgo/get/), [Privacy](https://browindustries.dev/dontletgo/privacy/), [Terms](https://browindustries.dev/dontletgo/terms/))
-- [Stapley](https://browindustries.dev/stapley/): iPhone app (coming soon) — the neighborhood pole, on your phone. ([Privacy](https://browindustries.dev/stapley/privacy/), [Terms](https://browindustries.dev/stapley/terms/))
-- [RealtyCalc](https://browindustries.dev/realtycalc/): iPhone app — mortgage, fix-and-flip, and hard money calculators for real estate investors. ([Privacy](https://browindustries.dev/realtycalc/privacy/), [Terms](https://browindustries.dev/realtycalc/terms/))
-- [Verdis](https://browindustries.dev/verdis/): iPhone and iPad app — lawn care jobs, quotes and crews. Website: https://getverdis.com/
-- [TurfTrace](https://browindustries.dev/turftrace/): iPhone app — trace a lawn or lot on a satellite map and get area in square feet and acres.
-- [Downcut](https://browindustries.dev/downcut/): iPhone game — you are a river, carving a canyon through rock one layer at a time. Website: https://playdowncut.com/
-- [Housefolk](https://browindustries.dev/housefolk/): iPhone app — a miniature of your real home that remembers the useful things about it. ([Privacy](https://browindustries.dev/housefolk/privacy/), [Terms](https://browindustries.dev/housefolk/terms/))
-- [Spurgle](https://browindustries.dev/spurgle/): iPhone game — the daily word game that plays by ear; forget spelling, think sound. ([Privacy](https://browindustries.dev/spurgle/privacy/), [Terms](https://browindustries.dev/spurgle/terms/))
-- [Frontline AI](https://browindustries.dev/frontline/): iPhone app (coming soon) — guided vehicle photos for dealerships. Website: https://frontlinestudiousa.com/
+- [Don't Let Go](https://browindustries.dev/dontletgo/): iPhone and Android game: hold the button, never let go. ([Download](https://browindustries.dev/dontletgo/get/), [Privacy](https://browindustries.dev/dontletgo/privacy/), [Terms](https://browindustries.dev/dontletgo/terms/))
+- [Stapley](https://browindustries.dev/stapley/): iPhone app (coming soon): the neighborhood pole, on your phone. ([Privacy](https://browindustries.dev/stapley/privacy/), [Terms](https://browindustries.dev/stapley/terms/))
+- [RealtyCalc](https://browindustries.dev/realtycalc/): iPhone app: mortgage, fix-and-flip, and hard money calculators for real estate investors. ([Privacy](https://browindustries.dev/realtycalc/privacy/), [Terms](https://browindustries.dev/realtycalc/terms/))
+- [Verdis](https://browindustries.dev/verdis/): iPhone and iPad app: lawn care jobs, quotes and crews. Website: https://getverdis.com/
+- [TurfTrace](https://browindustries.dev/turftrace/): iPhone app: trace a lawn or lot on a satellite map and get area in square feet and acres.
+- [Downcut](https://browindustries.dev/downcut/): iPhone game: you are a river, carving a canyon through rock one layer at a time. Website: https://playdowncut.com/
+- [Housefolk](https://browindustries.dev/housefolk/): iPhone app: a miniature of your real home that remembers the useful things about it. ([Privacy](https://browindustries.dev/housefolk/privacy/), [Terms](https://browindustries.dev/housefolk/terms/))
+- [Spurgle](https://browindustries.dev/spurgle/): iPhone game: the daily word game that plays by ear; forget spelling, think sound. ([Privacy](https://browindustries.dev/spurgle/privacy/), [Terms](https://browindustries.dev/spurgle/terms/))
+- [Frontline AI](https://browindustries.dev/frontline/): iPhone app (coming soon): guided vehicle photos for dealerships. Website: https://frontlinestudiousa.com/
 
 ## Sister Companies
 

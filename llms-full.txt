@@ -1,4 +1,4 @@
-# BROW Industries — Complete LLM Reference
+# BROW Industries: complete LLM reference
 
 - **Legal Entity:** Brow Industries LLC (Indiana limited liability company)
 - **Location:** 429 E Dupont Rd, Unit #2135, Fort Wayne, IN 46825, USA
@@ -10,8 +10,8 @@
 
 ## Mission & Vision
 
-- **Mission:** To transform meaningful ideas into thoughtfully engineered digital products that improve how people work, connect and play.
-- **Vision:** To build an enduring portfolio of independent digital products across business, technology and entertainment.
+- **Mission:** To take ideas that would help somebody and build them well enough that people keep using them, at work and at home.
+- **Vision:** A family of independent products for work, home and play, all built and run from Fort Wayne.
 - **Process:** Find the problem, sketch it, build it, put it out there, keep at it.
 
 ## Free Resource: The Small Business AI Prompt Guide
@@ -20,12 +20,12 @@
 - **Direct Fillable PDF:** https://browindustries.dev/prompt-guide/BROW-Industries-AI-Prompt-Guide.pdf
 - **Author:** BROW Industries
 - **Summary:** An 8-page practical guide for small business owners showing how to turn repetitive tasks into AI workflows.
-  1. **Page 1 — The Two-Prompt Method:** Start with *"Take everything that I'm about ready to say and create an actionable plan."* Give full messy context, review and correct the plan, then follow with *"From the plan that you just made, take action."*
-  2. **Page 2 — Tell It the Whole Story:** Five details to say out loud: the job, the steps, the snag, the result, and the limit (what always waits for approval).
-  3. **Pages 3–4 — Worked Example:** Turning a Friday Google-review-to-Instagram routine for a bakery into a repeatable review-posting assistant.
-  4. **Pages 5–6 — 12 Ready-to-Use Prompts:** Customer and vendor messages (reply to a vendor, estimate follow-up, frustrated customer, payment reminder, honest review request, call recap) plus marketing and daily operations (Reel script, week of posts, voice note to checklist, busy-day schedule, vendor quote comparison, first task to automate).
-  5. **Page 7 — Quick Reference ("What to say next"):** Twelve short follow-up lines to steer an AI draft when it is generic, too long, too technical, guessing, or needs testing.
-  6. **Page 8 — Fillable Worksheet ("Your first 15 minutes"):** Interactive PDF form to map one recurring task and assemble a reusable starter prompt.
+  1. **Page 1: The Two-Prompt Method:** Start with *"Take everything that I'm about ready to say and create an actionable plan."* Give full messy context, review and correct the plan, then follow with *"From the plan that you just made, take action."*
+  2. **Page 2: Tell It the Whole Story:** Five details to say out loud: the job, the steps, the snag, the result, and the limit (what always waits for approval).
+  3. **Pages 3–4: Worked Example:** Turning a Friday Google-review-to-Instagram routine for a bakery into a repeatable review-posting assistant.
+  4. **Pages 5–6: 12 Ready-to-Use Prompts:** Customer and vendor messages (reply to a vendor, estimate follow-up, frustrated customer, payment reminder, honest review request, call recap) plus marketing and daily operations (Reel script, week of posts, voice note to checklist, busy-day schedule, vendor quote comparison, first task to automate).
+  5. **Page 7: Quick Reference ("What to say next"):** Twelve short follow-up lines to steer an AI draft when it is generic, too long, too technical, guessing, or needs testing.
+  6. **Page 8: Fillable Worksheet ("Your first 15 minutes"):** Interactive PDF form to map one recurring task and assemble a reusable starter prompt.
 
 ## Software & Apps Portfolio
 
@@ -33,7 +33,7 @@
 - **Page:** https://browindustries.dev/dontletgo/
 - **Download Hub:** https://browindustries.dev/dontletgo/get/
 - **App Store:** https://apps.apple.com/us/app/dont-let-go-hold-on/id6845784035
-- **Description:** iPhone and Android game — hold the button, never let go.
+- **Description:** iPhone and Android game: hold the button, never let go.
 - **Legal:** https://browindustries.dev/dontletgo/privacy/ | https://browindustries.dev/dontletgo/terms/
 
 ### Stapley
@@ -63,7 +63,7 @@
 - **Page:** https://browindustries.dev/downcut/
 - **Website:** https://playdowncut.com/
 - **App Store:** https://apps.apple.com/us/app/downcut/id6841003412
-- **Description:** iPhone game — you are a river, carving a canyon through rock one layer at a time.
+- **Description:** iPhone game: you are a river, carving a canyon through rock one layer at a time.
 
 ### Housefolk
 - **Page:** https://browindustries.dev/housefolk/
