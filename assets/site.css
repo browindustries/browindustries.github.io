@@ -115,4 +115,4 @@ a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:3
 .foot-more p{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0}
 .foot-more b{flex:0 0 100%;color:var(--ink);font-weight:700}
 .foot-more a{padding:6px 0}
-@media(min-width:760px){.foot-more{display:flex;flex-wrap:wrap;gap:20px 72px}}
+@media(min-width:760px){.foot-more{display:flex;flex-wrap:wrap;gap:20px 56px}}
