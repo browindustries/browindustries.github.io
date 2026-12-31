@@ -415,3 +415,9 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 /* The homepage ends on the wordmark; company details live on the About page */
 .home:not(.about-page) .company{border-top:0;padding-top:0}
 .home:not(.about-page) .wordmark{margin-top:40px}
+
+/* Brow Ventures: full-width card with its shop drawing */
+.arm.arm-ventures{--bg:#FAF6EC;--fg:#10141C}
+.arm-art{display:none}
+@media(min-width:860px){.arm-ventures{grid-column:1/-1}}
+@media(min-width:1121px){.arm.arm-ventures{padding-right:770px}.arm-art{display:block;position:absolute;right:278px;bottom:44px;width:450px;height:auto}}

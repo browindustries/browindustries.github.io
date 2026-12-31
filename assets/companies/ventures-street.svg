@@ -1,0 +1,24 @@
+<svg viewBox="0 0 660 350" xmlns="http://www.w3.org/2000/svg" fill="#10141C" role="img" aria-label="A small shop on a main street with an open sign on the door">
+<defs><pattern id="screen" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><circle cx="3" cy="3" r="1.45"/></pattern>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="2.5" height="7"/></pattern></defs>
+<circle cx="330" cy="146" r="136" fill="#F4552A"/>
+<path fill="#FAF6EC" d="M392 62h128l-46-7q-9-20-25-13q-20-28-41 5q-9-2-16 15Z"/>
+<path fill="url(#screen)" d="M400 70h150l-34 13H400Z"/>
+<path d="M58 312V122L188 57V312Z"/>
+<path fill="#FAF6EC" d="M80 148h34v44h-34Z"/><path fill="url(#screen)" d="M80 192l34-17v17Z"/><path fill="#FAF6EC" d="M134 148h34v44h-34Z"/><path fill="url(#screen)" d="M134 192l34-17v17Z"/><path fill="#FAF6EC" d="M80 216h34v44h-34Z"/><path fill="url(#screen)" d="M80 260l34-17v17Z"/><path fill="#FAF6EC" d="M134 216h34v44h-34Z"/><path fill="url(#screen)" d="M134 260l34-17v17Z"/>
+<path d="M472 312V84L602 149V312Z"/>
+<path fill="#FAF6EC" d="M492 160h40v44h-40ZM546 160h36v44h-36ZM492 226h90v86h-90Z"/>
+<path fill="url(#hatch)" d="M492 160h40v44h-40ZM546 160h36v44h-36Z"/><path d="M536 226h4v86h-4ZM492 262h90v4h-90Z"/>
+<path fill="#FAF6EC" stroke="#10141C" stroke-width="7" d="M212 309V108H448V309Z"/>
+<path d="M202 98h256v14H202Z"/><path d="M230 121h200v28H230Z"/><path fill="#F4552A" d="M240 128h110v5H240ZM240 138h78v4h-78Z"/>
+<path fill="#FAF6EC" d="m404 127 9 4.5v13l-9-4.5ZM416 131.500l9-4.500v5.200l-9 4.500ZM416 139.300l9-4.500v5.200l-9 4.500Z"/>
+<path d="M230 212h122v70H230Z"/><path fill="#FAF6EC" d="M237 212h108v63H237Z"/><path fill="url(#screen)" d="M237 275 345 221v54Z"/>
+<path d="M246 262h36v13h-36ZM290 254h22v21h-22ZM318 262h20v13h-20Z"/><path fill="#F4552A" d="M250 246h28v16h-28ZM295 240h12v14h-12ZM321 250h14v12h-14Z"/>
+<path d="M224 282h134v10H224Z"/>
+<path d="M370 212h62v97h-62Z"/><path fill="#FAF6EC" d="M378 216h46v62h-46Z"/><circle cx="419" cy="290" r="3.500" fill="#F4552A"/>
+<path d="M401 214 387 232M401 214 415 232" stroke="#10141C" stroke-width="2"/><path fill="#F4552A" stroke="#10141C" stroke-width="2.500" d="M381 232h40v19h-40Z"/>
+<text x="401" y="246" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="850" font-size="12.500">OPEN</text>
+<path fill="#10141C" d="M212.0 158h23.6L222.8 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#F4552A" d="M235.6 158h23.6L249.6 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#10141C" d="M259.2 158h23.6L276.4 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#F4552A" d="M282.8 158h23.6L303.2 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#10141C" d="M306.4 158h23.6L330.0 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#F4552A" d="M330.0 158h23.6L356.8 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#10141C" d="M353.6 158h23.6L383.6 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#F4552A" d="M377.2 158h23.6L410.4 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#10141C" d="M400.8 158h23.6L437.2 200v10a13.4 9 0 0 1-26.8 0v-10Z"/><path fill="#F4552A" d="M424.4 158h23.6L464.0 200v10a13.4 9 0 0 1-26.8 0v-10Z"/>
+<path d="M28 312V152h6v160ZM20 140h22l-4 16H24Z"/><path fill="#F4552A" d="M25 143h12l-2 9h-8Z"/>
+<path d="M622 312v-62h6v62Z"/><path d="M625 178c25 0 33 21 26 39 9 17-6 38-26 38s-35-21-26-38c-7-18 1-39 26-39Z"/><path fill="none" stroke="#FAF6EC" stroke-width="2.500" d="M625 250v-44M625 226l12-10M625 234l-12-10"/>
+<path d="M10 312H649L624 319H36ZM91 323H551L530 331H112Z"/><path d="M140 335h369l-46 9H206Z" fill="url(#screen)"/></svg>
