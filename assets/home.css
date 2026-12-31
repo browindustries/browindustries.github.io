@@ -411,3 +411,7 @@ body.home{--paper:#10141C;--band:#10141C;--ink:#F4F6F9;--body:#cdd4e0;--muted:#A
 .home .arm-desc{margin-top:14px}
 .home .resource-band h2+p{margin-top:14px}
 @media(min-width:860px){.home .arms-head{grid-template-columns:minmax(0,1fr);gap:12px}.home .arm-links{padding-top:20px}}
+
+/* The homepage ends on the wordmark; company details live on the About page */
+.home:not(.about-page) .company{border-top:0;padding-top:0}
+.home:not(.about-page) .wordmark{margin-top:40px}
